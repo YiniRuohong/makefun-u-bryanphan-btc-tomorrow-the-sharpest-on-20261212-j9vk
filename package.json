@@ -1,8 +1,8 @@
 {
-  "name": "makefun-u-bryanphan-btc-tomorrow-the-sharpest-on-20261210-1xis",
+  "name": "makefun-u-bryanphan-btc-tomorrow-the-sharpest-on-20261212-j9vk",
   "version": "1.0.0",
   "private": true,
-  "description": "One-line BTC/USD close call for tomorrow, plus the catalyst that gets it there.",
+  "description": "One unhedged line: an exact BTC/USD close for tomorrow and the single catalyst that gets it there.",
   "type": "module",
   "engines": {
     "node": ">=22"
